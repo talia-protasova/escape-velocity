@@ -4,20 +4,30 @@
   box-sizing: border-box;
 }
 
-* {
+/* remove default margins (controlled) */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+figure {
   margin: 0;
 }
 
-html,
-body {
-  height: 100%;
+/* reset headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: inherit;
 }
 
-body {
-  line-height: 1.5;
-  -webkit-font-smoothing: antialiased;
-}
-
+/* media */
 img,
 picture,
 video,
@@ -27,23 +37,40 @@ svg {
   max-width: 100%;
 }
 
-svg {
-  flex-shrink: 0;
-}
-
+/* form elements */
 button,
 input,
 textarea,
 select {
   font: inherit;
+  color: inherit;
 }
 
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* links */
 a {
   text-decoration: none;
   color: inherit;
 }
 
+/* lists */
 ul,
 ol {
   list-style: none;
+}
+
+/* focus */
+:focus-visible {
+  outline: 2px solid var(--color-border);
+  outline-offset: 2px;
+}
+
+/* vector */
+svg {
+  flex-shrink: 0;
 }

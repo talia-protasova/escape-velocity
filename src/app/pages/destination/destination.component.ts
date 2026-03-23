@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { DataService } from '../../core/services/data.service';
-import { DestinationCardComponent } from './components/destination-card/destination-card.component';
+import { DestinationCardComponent } from './destination-card/destination-card.component';
 import { Destination } from '../../core/models/data.models';
 
 @Component({

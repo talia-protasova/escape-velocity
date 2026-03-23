@@ -1,7 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideAnimations } from '@angular/platform-browser/animations';
 import { DestinationCardComponent } from './destination-card.component';
-import { Destination } from '../../../../core/models/data.models';
+import { Destination } from '../../../core/models/data.models';
 
 const mockDestinations: Destination[] = [
   {

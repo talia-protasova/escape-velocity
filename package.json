@@ -4,9 +4,7 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "ng build  --base-href '/escape-velocity/'",
-    "build:pages": "ng build --base-href /escape-velocity/",
-    "preview:pages": "npm run build:pages && http-server dist",
+    "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },

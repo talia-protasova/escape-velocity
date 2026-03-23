@@ -8,12 +8,12 @@
 
 .crew-dots__dot {
   padding: 0;
-  width: var(--space-16);
-  height: var(--space-16);
+  width: var(--size-crew-dot-lg);
+  height: var(--size-crew-dot-lg);
 
-  border-radius: var(--round-border);
+  border-radius: var(--radius-round);
   border: none;
-  background-color: var(--color-white);
+  background-color: var(--crew-tab-bg);
   opacity: 0.2;
   cursor: pointer;
 
@@ -29,7 +29,7 @@
 }
 
 .crew-dots__dot:focus-visible {
-  outline: 2px solid var(--color-white);
+  outline: 4px solid var(--crew-tab-focus-outline);
   outline-offset: var(--space-4);
 }
 
@@ -48,7 +48,7 @@
   }
 
   .crew-dots__dot {
-    width: var(--space-24);
-    height: var(--space-24);
+    width: var(--size-crew-dot);
+    height: var(--size-crew-dot);
   }
 }

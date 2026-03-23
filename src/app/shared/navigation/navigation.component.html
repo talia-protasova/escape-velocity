@@ -1,13 +1,22 @@
-<div class="nav-overlay" *ngIf="isOpen" (click)="close.emit()"></div>
-
-<nav id="main-navigation" class="nav" [class.is-open]="isOpen">
+<div
+  class="nav-overlay"
+  *ngIf="isOpen"
+  (click)="close.emit()"
+  aria-hidden="true"
+></div>
+<nav
+  id="main-navigation"
+  class="nav"
+  [class.is-open]="isOpen"
+  [attr.aria-hidden]="!isOpen"
+>
   <button
     class="nav__close"
     type="button"
     (click)="close.emit()"
     aria-label="Close navigation"
   >
-    <svg class="nav__icon">
+    <svg class="nav__icon" aria-hidden="true">
       <use href="assets/svg/sprite.svg#icon-close"></use>
     </svg>
   </button>
@@ -20,8 +29,8 @@
         routerLinkActive="is-active"
         [routerLinkActiveOptions]="{ exact: true }"
       >
-        <span class="nav__number">00</span>
-        HOME
+        <span class="nav__number" aria-hidden="true">00</span>
+        Home
       </a>
     </li>
 
@@ -31,15 +40,15 @@
         routerLink="/destination"
         routerLinkActive="is-active"
       >
-        <span class="nav__number">01</span>
-        DESTINATION
+        <span class="nav__number" aria-hidden="true">01</span>
+        Destination
       </a>
     </li>
 
     <li class="nav__item">
       <a class="nav__link" routerLink="/crew" routerLinkActive="is-active">
-        <span class="nav__number">02</span>
-        CREW
+        <span class="nav__number" aria-hidden="true">02</span>
+        Crew
       </a>
     </li>
 
@@ -49,8 +58,8 @@
         routerLink="/technology"
         routerLinkActive="is-active"
       >
-        <span class="nav__number">03</span>
-        TECHNOLOGY
+        <span class="nav__number" aria-hidden="true">03</span>
+        Technology
       </a>
     </li>
   </ul>

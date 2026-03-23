@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { HeaderComponent } from './core/layout/header/header.component';
+import { HeaderComponent } from './shared/header/header.component';
 
 @Component({
   selector: 'app-root',
@@ -10,7 +10,7 @@ import { HeaderComponent } from './core/layout/header/header.component';
     <div class="layout">
       <app-header></app-header>
 
-      <main class="layout__content">
+      <main id="main-content" class="layout__content">
         <router-outlet></router-outlet>
       </main>
     </div>

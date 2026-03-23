@@ -1,7 +1,7 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { DestinationTabsComponent } from '../destination-tabs/destination-tabs.component';
 import { trigger, transition, style, animate } from '@angular/animations';
-import { Destination } from '../../../../core/models/data.models';
+import { Destination } from '../../../core/models/data.models';
 
 @Component({
   selector: 'app-destination-card',

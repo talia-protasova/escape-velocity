@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { DestinationTabsComponent } from './destination-tabs.component';
-import { Destination } from '../../../../core/models/data.models';
+import { Destination } from '../../../core/models/data.models';
 
 const mockDestinations: Destination[] = [
   {
@@ -89,7 +89,7 @@ describe('DestinationTabsComponent', () => {
 
   // role="tablist" and role="tab" are required for screen reader tab navigation
   it('should have correct ARIA roles', () => {
-    const list = fixture.nativeElement.querySelector('.destination-tabs__list');
+    const list = fixture.nativeElement.querySelector('.destination-tabs');
     const buttons = fixture.nativeElement.querySelectorAll(
       '.destination-tabs__button',
     );

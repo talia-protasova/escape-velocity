@@ -20,12 +20,12 @@
   font-family: var(--font-nav);
   font-size: clamp(
     var(--text-body),
-    var(--fluid-space-xsm),
+    var(--fluid-text-xsm),
     var(--text-accent-xs)
   );
-  letter-spacing: var(--space-2);
+  letter-spacing: var(--destination-tabs-letter-spacing);
   text-transform: uppercase;
-  color: var(--color-light-blue);
+  color: var(--color-base-lavender-blue);
 
   cursor: pointer;
   border-bottom: 2px solid transparent;
@@ -37,6 +37,11 @@
 }
 
 .destination-tabs__button.is-active {
-  color: var(--color-white);
-  border-bottom: 2px solid var(--color-white);
+  color: var(--color-base-white);
+  border-bottom: 3px solid var(--destination-tab-active-border);
+}
+
+.destination-tabs__button:focus-visible {
+  border-bottom: 3px solid var(--color-hover);
+  background-color: var(--destination-tab-focus-bg);
 }

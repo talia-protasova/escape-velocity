@@ -1,54 +1,33 @@
 @use "../../../../styles/tokens/breakpoints" as *;
-
-.technology-card__content {
-  max-width: calc(var(--space-272) * 2);
-}
+@use "../../../../styles/components/_texts-mixins" as *;
 
 .technology-card__subtitle {
-  font-family: var(--font-heading);
-  font-size: clamp(var(--text-sm), var(--fluid-space-md), var(--text-sm));
-  line-height: 1;
-  text-transform: uppercase;
   margin-bottom: var(--space-16);
-  color: var(--color-white);
-  font-feature-settings:
-    "liga" off,
-    "clig" off;
 
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
+  font-size: clamp(var(--text-sm), var(--fluid-text-md), var(--text-sm));
 
   opacity: 0.5;
+  @include text-heading(true);
 }
 
 .technology-card__title {
-  font-family: var(--font-heading);
-  font-size: clamp(var(--text-md), var(--fluid-space-md), var(--text-md));
-  line-height: 1;
-  text-transform: uppercase;
   margin-bottom: var(--space-16);
-  color: var(--color-white);
-  font-feature-settings:
-    "liga" off,
-    "clig" off;
 
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
+  font-size: clamp(var(--text-md), var(--fluid-text-md), var(--text-md));
+  @include text-heading(true);
 }
 
 .technology-card__description {
-  font-family: var(--font-body);
-  font-size: clamp(var(--text-body), var(--fluid-space-sm), var(--text-body));
+  font-size: clamp(var(--text-base), var(--fluid-space-sm), var(--text-body));
 
-  line-height: 180%;
-  color: var(--color-light);
+  @include description-text-base;
 }
 
 .technology-card__picture {
   display: flex;
   justify-content: flex-end;
+  margin: 0;
+  width: 100%;
 }
 
 .technology-card__image {
@@ -67,9 +46,9 @@
 
   .technology-card__picture {
     order: 1;
-
-    width: calc(var(--fluid-size-full) + var(--space-48));
     margin-left: -var(--space-24);
+
+    width: calc(var(--fluid-size-full) + var(--size-tech-image-offset));
     max-width: unset;
   }
 
@@ -84,14 +63,16 @@
 
   .technology-card__content {
     order: 3;
+
     text-align: center;
   }
 }
 @media (min-width: $bp-desktop) {
   .technology-card {
     display: grid;
-    grid-template-columns: min-content 1.5fr 1fr;
-    gap: var(--space-80);
+    grid-template-columns: min-content minmax(0, 1.2fr) minmax(0, 0.8fr);
+    gap: var(--space-64);
+
     align-items: center;
   }
 }

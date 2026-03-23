@@ -1,7 +1,9 @@
 <section class="technology">
   <div class="technology__inner container">
-    <h1 class="technology__title">
-      <span class="technology__number" aria-hidden="true">03</span>
+    <h1 class="technology__title section-title">
+      <span class="technology__number section-title__number" aria-hidden="true"
+        >03</span
+      >
       Space launch 101
     </h1>
 
@@ -11,6 +13,7 @@
         [technologies]="technologies"
         [activeIndex]="activeIndex"
         (select)="selectTechnology($event)"
+        class="technology__card"
       />
     </div>
   </div>

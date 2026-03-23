@@ -3,7 +3,7 @@
   src:
     url("../../assets/fonts/bellefair-regular.woff2") format("woff2"),
     url("../../assets/fonts/bellefair-regular.woff") format("woff");
-  font-weight: 400;
+  font-weight: var(--font-weight-regular);
   font-style: normal;
   font-display: swap;
 }
@@ -13,7 +13,7 @@
   src:
     url("../../assets/fonts/barlow-condensed-regular.woff2") format("woff2"),
     url("../../assets/fonts/barlow-condensed-regular.woff") format("woff");
-  font-weight: 400;
+  font-weight: var(--font-weight-regular);
   font-style: normal;
   font-display: swap;
 }

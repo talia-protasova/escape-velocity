@@ -1,24 +1,54 @@
 :root {
-  /* base colors */
-
-  --color-dark: #0b0d17;
-  --color-light: #d0d6f9;
-  --color-white: #ffffff;
+  /* base colors / text*/
+  --color-base-black: #0b0d17;
+  --black-35: rgba(0, 0, 0, 0.35);
+  --color-base-lavender: #d0d6f9;
+  --lavander-50: rgba(208, 214, 249, 0.5);
+  --color-base-white: #ffffff;
+  --white-50: rgba(255, 255, 255, 0.5);
+  --white-45: rgba(252, 252, 252, 0.451);
+  --white-25: rgba(255, 255, 255, 0.25);
+  --white-35: rgba(255, 255, 255, 0.35);
+  --white-15: rgba(255, 255, 255, 0.15);
+  --white-05: rgba(255, 255, 255, 0.05);
+  --color-overlay-black-35: rgba(0, 0, 0, 0.35);
+  --gradient-overlay-dark: linear-gradient(
+    to bottom,
+    rgba(11, 13, 23, 0) 60%,
+    rgba(11, 13, 23, 0.6) 80%,
+    rgba(11, 13, 23, 1) 100%
+  );
 
   /* borders */
-
-  --color-border: rgba(255, 255, 255, 0.25);
-  --color-hover: rgba(255, 255, 255, 0.5);
+  --color-border: var(--white-25);
+  --color-hover: var(--white-50);
 
   /* overlays */
-
-  --overlay-dark: rgba(0, 0, 0, 0.35);
+  --overlay-dark: var(--black-35);
 
   /* glass backgrounds */
+  --glass-dark: var(--white-15);
+  --glass-light: var(--white-05);
 
-  --glass-dark: rgba(11, 13, 23, 0.15);
-  --glass-light: rgba(255, 255, 255, 0.05);
+  /* navigation */
+  --color-nav-accent-bg: var(--white-45);
+  --nav-active-accent-bg: var(--color-base-white);
+  --nav-active-accent-border: var(--color-base-white);
 
-  /* explore button hover */
-  --color-explore-hover: rgba(255, 255, 255, 0.15);
+  /* home */
+  --explore-btn-bg: var(--color-base-white);
+  --color-explore-hover: var(--white-35);
+
+  /* destination tabs */
+  --destination-tab-focus-bg: var(--lavander-50);
+  --destination-tab-active-border: var(--color-base-white);
+
+  /* crew */
+  --crew-tab-bg: var(--color-base-white);
+  --crew-tab-focus-outline: var(--color-base-white);
+  --crew-member-img-overlay: var(--gradient-overlay-dark);
+
+  /* technology */
+  --tech-tabs-hover-focus-border: var(--color-base-white);
+  --tech-tabs-active-bg: var(--color-base-white);
 }

@@ -1,35 +1,44 @@
 @use "../../../../styles/tokens/breakpoints" as *;
+@use "../../../../styles/components/_texts-mixins" as *;
 
 .technology-tabs {
   display: flex;
   gap: var(--space-32);
+  width: fit-content;
 }
 
 .technology-tabs__button {
-  border-radius: var(--round-border);
+  border-radius: var(--radius-round);
   border: 1px solid var(--color-border);
   background: transparent;
 
-  font-family: var(--font-heading);
-  font-size: var(--text-sm);
-  color: var(--color-white);
+  font-size: clamp(var(--text-sm), var(--fluid-text-md), var(--text-sm));
   cursor: pointer;
 
   transition: all 0.2s ease;
+
+  @include text-heading(true);
 }
 
 .technology-tabs__button:hover {
-  border-color: var(--color-white);
+  border-color: var(--tech-tabs-hover-focus-border);
 }
 
 .technology-tabs__button.is-active {
-  background: var(--color-white);
-  color: var(--color-dark);
+  background: var(--tech-tabs-active-bg);
+  color: var(--color-base-black);
+}
+
+.technology-tabs__button:focus-visible {
+  border-color: var(--tech-tabs-hover-focus-border);
+
+  outline: 4px solid var(--tech-tabs-hover-focus-border);
+  outline-offset: var(--space-4);
 }
 @media (max-width: $bp-desktop) {
   .technology-tabs__button {
-    width: var(--space-56);
-    height: var(--space-56);
+    width: var(--size-tech-tab);
+    height: var(--size-tech-tab);
   }
 }
 
@@ -39,7 +48,7 @@
   }
 
   .technology-tabs__button {
-    width: var(--space-80);
-    height: var(--space-80);
+    width: var(--size-tech-tab-lg);
+    height: var(--size-tech-tab-lg);
   }
 }

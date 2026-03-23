@@ -1,4 +1,5 @@
 @use "../../../styles/tokens/breakpoints" as *;
+@use "../../../styles/components/section-title";
 
 .technology {
   display: flex;
@@ -9,38 +10,26 @@
   background-size: cover;
   background-position: center;
 }
-
+.technology__card {
+  display: block;
+}
 .technology__inner {
   width: 100%;
-}
-
-.technology__title {
-  display: flex;
-  align-items: center;
-  gap: var(--space-24);
-
-  font-family: var(--font-nav);
-  font-size: clamp(var(--text-body), var(--fluid-space-xsm), var(--text-xs));
-  letter-spacing: var(--space-4);
-  text-transform: uppercase;
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
-}
-
-.technology__number {
-  font-weight: 700;
-  font-style: bold;
-  opacity: 0.25;
 }
 
 .technology__content {
   display: flex;
   flex-direction: column;
 }
+
 @media (max-width: $max-phone) {
   .technology {
-    background-image: url("../../../assets/imgs/technology/background-technology-mobile.jpg");
+    background-image: image-set(
+      url("../../../assets/imgs/technology/background-technology-mobile.webp")
+        type("image/webp"),
+      url("../../../assets/imgs/technology/background-technology-mobile.jpg")
+        type("image/jpeg")
+    );
   }
   .technology__title {
     margin-bottom: var(--space-20);
@@ -51,7 +40,12 @@
 }
 @media (min-width: $bp-tablet) {
   .technology {
-    background-image: url("../../../assets/imgs/technology/background-technology-tablet.jpg");
+    background-image: image-set(
+      url("../../../assets/imgs/technology/background-technology-tablet.webp")
+        type("image/webp"),
+      url("../../../assets/imgs/technology/background-technology-tablet.jpg")
+        type("image/jpeg")
+    );
   }
   .technology__title {
     margin-bottom: var(--space-36);
@@ -63,7 +57,12 @@
 
 @media (min-width: $bp-desktop) {
   .technology {
-    background-image: url("../../../assets/imgs/technology/background-technology-desktop.jpg");
+    background-image: image-set(
+      url("../../../assets/imgs/technology/background-technology-desktop.webp")
+        type("image/webp"),
+      url("../../../assets/imgs/technology/background-technology-desktop.jpg")
+        type("image/jpeg")
+    );
   }
   .technology__title {
     margin-bottom: var(--space-64);

@@ -1,4 +1,9 @@
 @use "../../../../styles/tokens/breakpoints" as *;
+@use "../../../../styles/components/_texts-mixins" as *;
+
+.crew-card {
+  padding-bottom: var(--space-80);
+}
 
 .crew-card__content {
   display: flex;
@@ -19,12 +24,7 @@
     pointer-events: none;
     height: var(--space-120);
 
-    background: linear-gradient(
-      to bottom,
-      rgba(11, 13, 23, 0) 60%,
-      rgba(11, 13, 23, 0.6) 80%,
-      rgba(11, 13, 23, 1) 100%
-    );
+    background: var(--crew-member-img-overlay);
   }
 }
 
@@ -33,50 +33,26 @@
 }
 
 .crew-card__role {
-  font-family: var(--font-heading);
-  font-size: clamp(var(--text-sm), var(--fluid-space-md), var(--text-sm));
-  line-height: 1;
-  text-transform: uppercase;
   margin-bottom: var(--space-16);
-  color: var(--color-white);
-  font-feature-settings:
-    "liga" off,
-    "clig" off;
-
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
+  font-size: clamp(var(--text-sm), var(--fluid-text-md), var(--text-sm));
 
   opacity: 0.5;
+  @include text-heading(true);
 }
 .crew-card__name {
-  font-family: var(--font-heading);
-  font-size: clamp(var(--text-md), var(--fluid-space-md), var(--text-md));
-  line-height: 1;
-  text-transform: uppercase;
   margin-bottom: var(--space-16);
-  color: var(--color-white);
-  font-feature-settings:
-    "liga" off,
-    "clig" off;
+  font-size: clamp(var(--text-md), var(--fluid-text-md), var(--text-md));
 
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
+  @include text-heading(true);
 }
 
 .crew-card__bio {
   margin-bottom: var(--space-40);
 
-  font-family: var(--font-body);
-  font-size: clamp(var(--text-nav), var(--fluid-space-sm), var(--text-body));
-  color: var(--color-light);
-  line-height: 180%;
+  font-size: clamp(var(--text-base), var(--fluid-text-sm), var(--text-body));
+  @include description-text-base;
 }
 
-.crew-card {
-  padding-bottom: var(--space-80);
-}
 @media (max-width: $max-tablet) {
   .crew-card {
     display: flex;
@@ -101,7 +77,7 @@
   }
   .crew-card {
     display: grid;
-    grid-template-columns: 1.15fr 0.95fr;
+    grid-template-columns: 1.15fr 0.85fr;
     align-items: flex-start;
     gap: var(--space-120);
   }
@@ -115,7 +91,7 @@
     margin-bottom: auto;
   }
   .crew-card__picture {
-    height: var(--space-448);
+    height: var(--crew-hero-image-size);
   }
   .crew-card__image {
     height: 100%;

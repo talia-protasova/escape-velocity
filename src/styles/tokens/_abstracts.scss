@@ -1,3 +1,13 @@
 :root {
-  --round-border: 50%;
+  /* radius */
+  --radius-round: 50%;
+
+  /* z-index */
+  --z-overlay: 100;
+
+  /* effects */
+  --blur-strong: blur(40px);
+
+  /* opacity */
+  --opacity-muted: 0.25;
 }
