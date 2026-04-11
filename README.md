@@ -84,6 +84,13 @@ at intermediate widths.
 
 ---
 
+## Quality
+
+All 4 routes: Lighthouse 100 / 100 / 100 / 100
+
+Accessibility: WAVE - no errors detected on all 4 routes · AIM Score 10/10
+
+---
 ## Getting started
 ```bash
 npm install        # install dependencies
