@@ -4,12 +4,7 @@
   (click)="close.emit()"
   aria-hidden="true"
 ></div>
-<nav
-  id="main-navigation"
-  class="nav"
-  [class.is-open]="isOpen"
-  [attr.aria-hidden]="!isOpen"
->
+<nav id="main-navigation" class="nav" [class.is-open]="isOpen">
   <button
     class="nav__close"
     type="button"

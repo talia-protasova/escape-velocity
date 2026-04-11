@@ -9,9 +9,11 @@
     <img
       class="destination-card__image"
       [src]="destination.images.png"
-      [alt]="destination.name"
+      alt="View of {{ destination.name }}"
       loading="eager"
       decoding="async"
+      width="448"
+      height="448"
     />
   </picture>
   <div class="destination-card__content">
